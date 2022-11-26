@@ -1,7 +1,7 @@
 ```
 Author: AndreiBaraian
 Branch: homework_3
-Commit: 303009b07b6b921c74d673d0e7c8e548cbf10675
+Commit: baae41797f768449894462c64d2ec0e3e91a68c6
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -30,31 +30,27 @@ Commit: 303009b07b6b921c74d673d0e7c8e548cbf10675
 
 +++ Expected output
 
-@@ -1,8 +1,9 @@
+@@ -1,5 +1,5 @@
 
  Welcome to the fortune teller program!
--Please enter your name: Please enter the time of year when you were born:
+-Please enter your name: 
 +Please enter your name:
-+Please enter the time of year when you were born:
+ Please enter the time of year when you were born:
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
- Please enter another adjective:
- 
--Here is your description
-+Here is your description:
- You, the clever STL guru that eats UB for breakfast
 
 ```
 
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-Please enter your name: Please enter the time of year when you were born:
+Please enter your name: 
+Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
 
-Here is your description
+Here is your description:
 You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -76,31 +72,27 @@ You, the clever STL guru that eats UB for breakfast
 
 +++ Expected output
 
-@@ -1,8 +1,9 @@
+@@ -1,5 +1,5 @@
 
  Welcome to the fortune teller program!
--Please enter your name: Please enter the time of year when you were born:
+-Please enter your name: 
 +Please enter your name:
-+Please enter the time of year when you were born:
+ Please enter the time of year when you were born:
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
- Please enter another adjective:
- 
--Here is your description
-+Here is your description:
- I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-Please enter your name: Please enter the time of year when you were born:
+Please enter your name: 
+Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
 
-Here is your description
+Here is your description:
 I, the clever coding beast that finds errors quicker than the compiler
 
 ```
