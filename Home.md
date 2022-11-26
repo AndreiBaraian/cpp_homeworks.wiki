@@ -1,7 +1,7 @@
 ```
 Author: AndreiBaraian
-Branch: homework2
-Commit: 3f00354c1aa46b329a088286c1cbb529e1f69f1e
+Branch: homework_3
+Commit: 303009b07b6b921c74d673d0e7c8e548cbf10675
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,6 +13,9 @@ Commit: 3f00354c1aa46b329a088286c1cbb529e1f69f1e
 | Homework 2 | Fortune teller | Build succeeded | ✅ |
 |  |  | Fortune telling checks out for you in spring | ❌ |
 |  |  | Fortune telling checks out for me in autumn | ❌ |
+| Homework 3 | Guessing game | Build succeeded | ✅ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ✅ |
 
 # Encountered errors
 
